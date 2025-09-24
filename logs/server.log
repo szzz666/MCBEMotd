@@ -1,0 +1,11 @@
+2025-09-24 14:56:38.192 [main] ERROR - 读取配置文件失败
+2025-09-24 14:56:38.201 [main] INFO - HTTP服务已经启动，访问地址：
+2025-09-24 14:56:38.202 [main] INFO - http://localhost:0/motd?ip=服务器IP地址&port=服务器端口
+2025-09-24 14:56:38.213 [Thread-0] INFO - Logging initialized @359ms to org.eclipse.jetty.util.log.Slf4jLog
+2025-09-24 14:56:38.223 [Thread-0] ERROR - ignite failed
+java.lang.IllegalArgumentException: 'host' must not be null
+	at spark.utils.Assert.notNull(Assert.java:67) ~[spark-core-2.9.4.jar:?]
+	at spark.embeddedserver.jetty.SocketConnectorFactory.createSocketConnector(SocketConnectorFactory.java:46) ~[spark-core-2.9.4.jar:?]
+	at spark.embeddedserver.jetty.EmbeddedJettyServer.ignite(EmbeddedJettyServer.java:113) ~[spark-core-2.9.4.jar:?]
+	at spark.Service.lambda$init$2(Service.java:633) ~[spark-core-2.9.4.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
